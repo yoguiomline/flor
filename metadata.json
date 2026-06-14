@@ -1,0 +1,6 @@
+{
+  "name": "Oráculo de Runas",
+  "description": "Oráculo de Runas Nórdicas para Flori Le Mat, terapeuta holística.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
